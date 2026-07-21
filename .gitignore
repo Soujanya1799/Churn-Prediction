@@ -1,0 +1,13 @@
+# Python / Jupyter dev environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Datasets (not committed to the repo)
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# Notebook-generated output files
+fligts.csv
+seaonal.csv
+forecast.csv
